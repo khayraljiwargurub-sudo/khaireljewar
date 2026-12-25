@@ -1195,7 +1195,7 @@ export default async function AboutPage({ params: { lang } }: { params: { lang: 
       {/* ── CTA ── */}
       <section className="bg-canvas pb-14 sm:pb-24">
         <Container size="large">
-          <div className="relative overflow-hidden rounded-[1.75rem] bg-[linear-gradient(145deg,#0C1812_0%,#1A332A_55%,#2F5C48_100%)] px-6 py-10 text-cream sm:px-12 sm:py-14">
+          <div className="relative overflow-hidden rounded-[1.75rem] bg-[linear-gradient(145deg,#0B5D2B_0%,#0A7A38_55%,#2F5C48_100%)] px-6 py-10 text-cream sm:px-12 sm:py-14">
             <div className="pointer-events-none absolute -end-20 -top-20 h-72 w-72 rounded-full bg-secondary/20 blur-3xl" aria-hidden />
             <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
               <div className="max-w-2xl">

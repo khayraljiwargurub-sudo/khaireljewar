@@ -120,7 +120,7 @@ export default function CategoryShowcaseBanner({
   return (
     <section
       aria-label={title}
-      className="mb-5 overflow-hidden rounded-[1.35rem] border border-primary/15 bg-[linear-gradient(145deg,#0C1812_0%,#1A332A_55%,#2F5C48_100%)] shadow-[0_24px_60px_-36px_rgba(12,24,18,0.8)] sm:mb-8 sm:rounded-[1.75rem]"
+      className="mb-5 overflow-hidden rounded-[1.35rem] border border-primary/15 bg-[linear-gradient(145deg,#0B5D2B_0%,#0A7A38_55%,#2F5C48_100%)] shadow-[0_24px_60px_-36px_rgba(12,24,18,0.8)] sm:mb-8 sm:rounded-[1.75rem]"
     >
       <div className="grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr]">
         <Link
@@ -135,7 +135,7 @@ export default function CategoryShowcaseBanner({
             sizes="(max-width: 1024px) 100vw, 480px"
             className="object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0C1812]/55 via-transparent to-transparent lg:bg-gradient-to-l lg:from-[#0C1812]/40" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0B5D2B]/55 via-transparent to-transparent lg:bg-gradient-to-l lg:from-[#0B5D2B]/40" />
           {isOrchardImage(hero.image) && <BrandStamp size="md" />}
         </Link>
 

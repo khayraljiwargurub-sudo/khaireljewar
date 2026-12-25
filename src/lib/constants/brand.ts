@@ -1,4 +1,4 @@
-/** KHAIR ALJAAR FOODS — Jeddah, Saudi Arabia */
+/** KHAIR AL JEWAR GROUP — Cairo, Egypt */
 
 function envOr(key: string, fallback: string): string {
   const value = process.env[key]?.trim()
@@ -15,19 +15,19 @@ const phoneTel = phoneDisplay.startsWith('+') ? phoneDisplay.replace(/\s/g, '') 
 
 export const BRAND = {
   name: {
-    en: 'Khair Aljaar',
+    en: 'Khair Al Jewar',
     ar: 'خير الجوار',
     ur: 'خیر الجوار',
     hi: 'ख़ैर अल-जवार',
   },
   nameFull: {
-    en: 'Khair Aljaar Foods',
-    ar: 'خير الجوار للأغذية',
+    en: 'Khair Al Jewar Group',
+    ar: 'خير الجوار جروب للتصدير',
     ur: 'خیر الجوار فوڈز',
     hi: 'ख़ैर अल-जवार फ़ूड्स',
   },
   nameGroup: {
-    en: 'Khair Aljaar Group',
+    en: 'Khair Al Jewar Group',
     ar: 'مجموعة خير الجوار',
     ur: 'خیر الجوار گروپ',
     hi: 'ख़ैर अल-जवार समूह',
@@ -39,20 +39,20 @@ export const BRAND = {
     hi: 'थिमर अर्दिना',
   },
   tagline: {
-    ar: 'خير الجوار… من جدة إلى العالم',
-    en: 'Neighborly goodness — from Jeddah to the world',
+    ar: 'خير الجوار… من مصر إلى العالم',
+    en: 'Neighborly goodness — from Egypt to the world',
     ur: 'خیر الجوار… جدّہ سے دنیا تک',
     hi: 'पड़ोस की भलाई — जेद्दाह से दुनिया तक',
   },
   positioning: {
-    en: 'A Jeddah food house — hospitality, trust, and export-ready quality.',
-    ar: 'بيت غذائي من جدة — ضيافة، ثقة، وجودة جاهزة للتصدير.',
+    en: 'An Egyptian export company headquartered in Cairo — supplying Saudi Arabia and the Gulf.',
+    ar: 'شركة مصرية مقرها القاهرة للتصدير وتوريد الأغذية للسعودية والخليج.',
     ur: 'جدّہ کا فوڈ ہاؤس — مہمان نوازی، اعتماد، اور برآمد کے لیے تیار معیار۔',
     hi: 'जेद्दाह का फ़ूड हाउस — मेहमाननवाज़ी, भरोसा और निर्यात-तैयार गुणवत्ता।',
   },
   sourcing: {
-    en: 'We source from trusted partner farms and coordinate export with care from Jeddah.',
-    ar: 'نورد من مزارع شريكة موثوقة وننسّق التصدير بعناية من جدة.',
+    en: 'We source from trusted Egyptian partner farms and coordinate export from Cairo.',
+    ar: 'نورد من مزارع شريكة موثوقة وننسّق التصدير من القاهرة.',
     ur: 'ہم معتبر پارٹنر فارمز سے سامان حاصل کرتے ہیں اور جدّہ سے برآمد کو احتیاط سے مربوط کرتے ہیں۔',
     hi: 'हम विश्वसनीय साझेदार फ़ार्मों से स्रोत करते हैं और जेद्दाह से निर्यात सावधानी से समन्वयित करते हैं।',
   },
@@ -75,28 +75,28 @@ export const BRAND = {
     ],
   },
   city: {
-    en: 'Jeddah',
-    ar: 'جدة',
+    en: 'Cairo',
+    ar: 'القاهرة',
     ur: 'جدّہ',
     hi: 'जेद्दाह',
   },
   country: {
-    en: 'Saudi Arabia',
-    ar: 'المملكة العربية السعودية',
+    en: 'Egypt',
+    ar: 'جمهورية مصر العربية',
     ur: 'مملکت سعودی عرب',
     hi: 'सऊदी अरब',
   },
   contact: {
     address: {
-      en: "Abu Ma'ali Al-Hadari, Al-Safa, Jeddah 23454, Saudi Arabia",
-      ar: 'أبو معالي الحضري، الصفا، جدة 23454، المملكة العربية السعودية',
+      en: 'Fifth Settlement — Gardina, Cairo, Egypt',
+      ar: 'التجمع الخامس - جاردينا، القاهرة، مصر',
       ur: 'ابو معالی الحضری، الصفا، جدّہ 23454، سعودی عرب',
       hi: 'अबू माअली अल-हदरी, अल-सफा, जेद्दाह 23454, सऊदी अरब',
     },
     phone: phoneDisplay,
     phoneTel,
     phoneWa,
-    email: envOr('NEXT_PUBLIC_CONTACT_EMAIL', 'info@khairaljaarfoods.com'),
+    email: envOr('NEXT_PUBLIC_CONTACT_EMAIL', 'info@khairaljewargroup.com'),
     hours: {
       en: 'Sun – Thu · 9:00 – 17:00 (AST)',
       ar: 'الأحد – الخميس · 9:00 – 17:00 (توقيت السعودية)',

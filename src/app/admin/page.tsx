@@ -39,7 +39,7 @@ async function getStats() {
 }
 
 const STATS_CARDS = (s: Awaited<ReturnType<typeof getStats>>) => [
-  { label: 'Total Orders', value: s.totalOrders.toLocaleString(), icon: '📦', color: '#1a332a', light: '#d1fae5' },
+  { label: 'Total Orders', value: s.totalOrders.toLocaleString(), icon: '📦', color: '#0a7a38', light: '#d1fae5' },
   { label: 'Total Revenue', value: formatEGP(s.totalRevenue), icon: '💰', color: '#065f46', light: '#a7f3d0' },
   { label: 'Pending Action', value: s.pendingOrders.toLocaleString(), icon: '⏳', color: '#92400e', light: '#fef3c7' },
   { label: "Today's Orders", value: s.todayOrders.toLocaleString(), icon: '📅', color: '#1e40af', light: '#dbeafe' },

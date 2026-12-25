@@ -2,7 +2,7 @@
 
 import { cn } from '@/lib/utils/cn'
 
-const INK = '#1A332A'
+const INK = '#0A7A38'
 const LEAF = '#2F5C48'
 const GOLD = '#D4A83A'
 
