@@ -26,6 +26,11 @@ export default function HeroBrand({ lang }: { lang: string }) {
       />
 
       <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b5d2b]/90 via-[#0b5d2b]/45 to-transparent"
+        aria-hidden
+      />
+
+      <div
         className="pointer-events-none absolute inset-x-0 bottom-0 h-1.5 bg-secondary md:h-2"
         aria-hidden
       />
@@ -36,16 +41,16 @@ export default function HeroBrand({ lang }: { lang: string }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.45, ease: BRAND_EASE }}
           className={cn(
-            'mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-secondary-600 sm:text-xs md:mb-3 md:text-sm',
+            'mb-2 inline-block w-fit rounded-full bg-secondary px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#241a05] sm:text-sm md:mb-3',
             localeFontClass(lang),
             lang !== 'en' && 'normal-case tracking-normal'
           )}
         >
           {tx(lang, {
-            en: 'From Jeddah',
-            ar: 'من جدة',
-            ur: 'جدّہ سے',
-            hi: 'जेद्दाह से',
+            en: 'Egyptian Exporter · Cairo',
+            ar: 'شركة مصرية · القاهرة',
+            ur: 'مصری برآمد کنندہ · قاہرہ',
+            hi: 'मिस्री निर्यातक · काहिरा',
           })}
         </motion.p>
 
@@ -54,7 +59,7 @@ export default function HeroBrand({ lang }: { lang: string }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.04, ease: BRAND_EASE }}
           className={cn(
-            'mb-2 max-w-[18ch] text-[clamp(2.35rem,9vw,5.25rem)] font-semibold leading-[1.05] tracking-tight text-primary text-balance md:mb-3',
+            'mb-2 max-w-[18ch] text-[clamp(2.35rem,9vw,5.25rem)] font-semibold leading-[1.08] tracking-tight text-white text-balance md:mb-3',
             localeDisplayClass(lang)
           )}
         >
@@ -66,7 +71,7 @@ export default function HeroBrand({ lang }: { lang: string }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.45, delay: 0.08, ease: BRAND_EASE }}
           className={cn(
-            'mb-3 max-w-lg text-[clamp(1.05rem,3.8vw,1.55rem)] font-medium leading-snug text-primary/85 text-balance md:mb-4',
+            'mb-3 max-w-lg text-[clamp(1.05rem,3.8vw,1.55rem)] font-medium leading-snug text-[#f7f4ec] text-balance md:mb-4',
             localeDisplayClass(lang)
           )}
         >

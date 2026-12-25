@@ -22,7 +22,7 @@ export default function CheckoutForm({ lang }: { lang: string }) {
 
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
-  const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('paymob')
+  const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('cod')
   const [form, setForm] = useState<CheckoutCustomer>({
     fullName: '',
     email: '',

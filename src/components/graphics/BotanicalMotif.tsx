@@ -26,7 +26,7 @@ export default function BotanicalMotif({
           ? '#8FB09F'
           : tone === 'farm'
             ? '#2BB673'
-            : '#1A332A'
+            : '#0A7A38'
 
   const common = cn('pointer-events-none select-none', className)
 

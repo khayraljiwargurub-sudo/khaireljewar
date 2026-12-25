@@ -20,16 +20,16 @@ export function generateMetadata({ params: { lang } }: { params: { lang: string 
     lang: locale,
     path: '',
     title: tx(locale, {
-      en: 'Fresh & Frozen Produce Exporter from Jeddah | Khair Aljaar',
-      ar: 'توريد وتصدير الخضار والفاكهة من جدة | خير الجوار',
-      ur: 'جدّہ سے تازہ اور منجمد پیداوار برآمد کنندہ | خیر الجوار',
-      hi: 'जेद्दाह से ताज़ा व फ्रोज़न उपज निर्यातक | ख़ैर अल-जवार',
+      en: 'Egyptian Produce & Rice Exporter to Saudi Arabia & GCC | Khair Al Jewar',
+      ar: 'تصدير الخضار والفاكهة والأرز من مصر للسعودية والخليج | خير الجوار',
+      ur: 'مصر سے سعودی عرب اور خلیج کے لیے تازہ اور منجمد پیداوار برآمد کنندہ | خیر الجوار',
+      hi: 'मिस्र से सऊदी अरब व खाड़ी के लिए उपज निर्यातक | ख़ैर अल-जवार',
     }),
     description: tx(locale, {
-      en: 'Jeddah wholesale supplier of citrus, dates, fruits, vegetables, and IQF frozen produce. Export across Saudi Arabia and the Gulf. Request a quote.',
-      ar: 'مورّد جملة من جدة للموالح والتمور والفواكه والخضروات والمجمدات IQF. توريد وتصدير للسعودية والخليج. اطلب عرض سعر.',
-      ur: 'جدّہ سے مرکبات، کھجور، پھل، سبزیاں اور IQF منجمد پیداوار بالجملہ۔ سعودی عرب اور خلیج کے لیے برآمد۔ قیمت کی درخواست کریں۔',
-      hi: 'जेद्दाह से साइट्रस, खजूर, फल, सब्ज़ियाँ और IQF फ्रोज़न उपज थोक में। सऊदी अरब व खाड़ी के लिए निर्यात। कोटेशन माँगें।',
+      en: 'Egyptian exporter headquartered in Cairo supplying fresh citrus, fruits, vegetables, IQF frozen produce, legumes, and Camolino rice to Saudi Arabia and the Gulf. Request a quote.',
+      ar: 'شركة مصرية مقرها القاهرة لتصدير الخضار والفاكهة الطازجة والمجمدة IQF والبقول والأرز المصري الكامولينو للسعودية والخليج. اطلب عرض سعر.',
+      ur: 'قاہرہ، مصر سے تازہ پھل، سبزیاں، IQF منجمد پیداوار، دالیں اور مصری چاول کی برآمد۔ قیمت کی درخواست کریں۔',
+      hi: 'काहिरा, मिस्र से ताज़ा फल, सब्ज़ियाँ, IQF फ्रोज़न उपज, दालें और मिस्री चावल का निर्यात। कोटेशन माँगें।',
     }),
   })
 }

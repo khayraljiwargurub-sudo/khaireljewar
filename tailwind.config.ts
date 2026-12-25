@@ -11,17 +11,17 @@ const config: Config = {
       colors: {
         /* Deep forest — brand primary */
         primary: {
-          DEFAULT: '#1A332A',
+          DEFAULT: '#0A7A38',
           50: '#F3F6F4',
           100: '#E2EBE6',
           200: '#C5D6CC',
           300: '#8FB09F',
           400: '#5A8A72',
           500: '#2F5C48',
-          600: '#1A332A',
+          600: '#0A7A38',
           700: '#152920',
           800: '#102018',
-          900: '#0C1812',
+          900: '#0B5D2B',
         },
         /* Fresh leaf green — breaks harvest orange, not dusty sage */
         farm: {
@@ -52,13 +52,13 @@ const config: Config = {
         },
         /* Deep forest ink */
         dark: {
-          DEFAULT: '#1A332A',
+          DEFAULT: '#0A7A38',
           50: '#F3F6F4',
           100: '#E2EBE6',
           200: '#C5D6CC',
           500: '#3D5C50',
           800: '#152920',
-          900: '#1A332A',
+          900: '#0A7A38',
         },
         /* Warm cream canvas */
         canvas: {

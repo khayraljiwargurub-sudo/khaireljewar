@@ -4,12 +4,13 @@
 
 @layer base {
   :root {
-    --color-primary: #1a332a;
+    --color-primary: #0a7a38;
+    --color-primary-light: #129a46;
     --color-secondary: #e5b84a;
     --color-accent-action: #e5b84a;
-    --color-dark: #1a332a;
-    --color-canvas: #f7f4ec;
-    --color-mist: #f0ebe0;
+    --color-dark: #123321;
+    --color-canvas: #eef7ee;
+    --color-mist: #f7f4ec;
     --color-white: #ffffff;
     --header-height: 72px;
     --header-height-md: 88px;
